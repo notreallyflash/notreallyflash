@@ -74,25 +74,28 @@ CS grad based in Kuwait,designing interfaces in Figma and building backends in P
   </tr>
 </table>
 
+
 ## the toolkit
 
 **Languages & Web**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,kotlin,js,html,css&perline=5&theme=dark" alt="Python, Kotlin, JavaScript, HTML and CSS" />
+  <img src="https://skillicons.dev/icons?i=py,kotlin,js,html,css&perline=5&theme=dark" alt="Python, Kotlin, JavaScript, HTML and CSS" title="Python, Kotlin, JavaScript, HTML and CSS" />
 </p>
 
 **Backend & Data**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" alt="FastAPI" />
+  <img src="https://skillicons.dev/icons?i=fastapi,firebase,supabase&perline=3&theme=dark" alt="FastAPI, Firebase and Supabase" title="FastAPI, Firebase and Supabase" />
 </p>
-<sub>Also: PyMuPDF · SQL · Microsoft SQL Server</sub>
+<sub>Also: REST APIs · SQL · PyMuPDF</sub>
 
 **Design & Workflow**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=figma,git,github,vscode,androidstudio&perline=5&theme=dark" alt="Figma, Git, GitHub, VS Code and Android Studio" />
+  <img src="https://skillicons.dev/icons?i=figma,git,github,vscode,androidstudio&perline=5&theme=dark" alt="Figma, Git, GitHub, VS Code and Android Studio" title="Figma, Git, GitHub, VS Code and Android Studio" />
 </p>
+<sub>Also: Framer</sub>
 
-**Exploring:** `React` `Next.js` `Docker` `Google Cloud`
+**Exploring:** `React` `TypeScript` `Next.js` `Docker` `Google Cloud`
+
 
 <p align="center"><strong>Have a problem worth making simpler?</strong><br />
 <a href="mailto:faheemhashim.work@gmail.com">Say hello</a></p>
